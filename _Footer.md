@@ -1,0 +1,1 @@
+[Denoted Sample JSON Return Available Here](https://github.com/Megadynamite/BF4-API-Documentation/blob/master/Battle%20Reports.json5)
