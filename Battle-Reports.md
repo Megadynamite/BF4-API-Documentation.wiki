@@ -1,6 +1,6 @@
-## /bf4/warsawoverviewpopulate
+## /bf4/warsawbattlereportspopulate
 ### Usage: 
-`https://battlelog.battlefield.com/bf4/warsawoverviewpopulate/[personaId]/[gameId]/[platformId]`
+`https://battlelog.battlefield.com/bf4/warsawbattlereportspopulate/[personaId]/[gameId]/[platformId]`
 
 ### Parameters
 - None
